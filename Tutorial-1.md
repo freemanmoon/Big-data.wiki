@@ -4,7 +4,7 @@ In Class Programming – 1
 24th Jan 2019
 
 1.GitHub desktop
-
+![](https://github.com/freemanmoon/Big-data/blob/master/Tut1/Tut1100.png)
 
 2. Zenhub
 
