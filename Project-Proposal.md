@@ -18,19 +18,23 @@ The caption that will be generated for a given image will provide general detail
 A couple existing applications within this theme include iNaturalist, Seek, FlowerChecker and eBird.
 
 
-[### iNaturalist](https://www.inaturalist.org/)
+[iNaturalist](https://www.inaturalist.org/)
+
 This application helps a user identify plants and animals. It relies on the use of ‘citizen scientists’ to produce images and recordings of the different organisms. When provided an image, the application has the ability to provide the species of the organism present in the image. If the application cannot determine the species of the organism, due to image quality, it will attempt to provide the genus or family that the organism belongs to.
 
 
-[### Seek](https://play.google.com/store/apps/details?id=org.inaturalist.seek&pcampaignid=MKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1)
+[Seek](https://play.google.com/store/apps/details?id=org.inaturalist.seek&pcampaignid=MKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1)
+
 Seek is an application also made by iNaturalist with the purpose of encouraging families to explore outdoors. The application focuses more on achievements and learning about the animals and plants as a family focus.
 
 
-[### FlowerChecker](http://www.flowerchecker.com/)
+[FlowerChecker](http://www.flowerchecker.com/)
+
 This application allows users to take pictures of unknown plants and experts at FlowerChecker will identify the plant for you. This application does not implement any machine learning and instead has the user wait for a response from an expert that identifies the plant.
 
 
-[### eBird](https://ebird.org/about)
+[eBird](https://ebird.org/about)
+
 This application relies on regional collaborators and verifies the data quality submitted by having regional experts review the data.
 
 
