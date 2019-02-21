@@ -7,7 +7,7 @@ In Class Programming – 1
 
 
 
-![](https://github.com/freemanmoon/Big-data/blob/master/Tut1/Tut1100.png)
+![](https://github.com/freemanmoon/Big-data/blob/master/ICP1/Tut1100.png)
 
 
 
@@ -16,7 +16,7 @@ In Class Programming – 1
 
 
 
-![](https://github.com/freemanmoon/Big-data/blob/master/Tut1/Tut1113.png)
+![](https://github.com/freemanmoon/Big-data/blob/master/ICP1/Tut1113.png)
 
 
 
@@ -27,7 +27,7 @@ intelliJ
 
 
 
-![](https://github.com/freemanmoon/Big-data/blob/master/Tut1/Tut1142.png)
+![](https://github.com/freemanmoon/Big-data/blob/master/ICP1/Tut1142.png)
 
 
 
@@ -38,7 +38,7 @@ Pycharm
 
 
 
-![](https://github.com/freemanmoon/Big-data/blob/master/Tut1/Tut1153.png)
+![](https://github.com/freemanmoon/Big-data/blob/master/ICP1/Tut1153.png)
 
 
 
@@ -49,7 +49,7 @@ Pycharm
 
 
 
-![](https://github.com/freemanmoon/Big-data/blob/master/Tut1/Tut1168.png)
+![](https://github.com/freemanmoon/Big-data/blob/master/ICP1/Tut1168.png)
 
 
 
@@ -57,4 +57,4 @@ Pycharm
 
 5.tensorflow installation
 
-![](https://github.com/freemanmoon/Big-data/blob/master/Tut1/Tut1196.png)
+![](https://github.com/freemanmoon/Big-data/blob/master/ICP1/Tut1196.png)
